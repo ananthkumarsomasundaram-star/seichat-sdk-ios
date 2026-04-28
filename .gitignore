@@ -1,0 +1,14 @@
+# React Native — reinstall with npm ci / npm install
+RNCore/node_modules/
+
+# Xcode / SwiftPM — machine-specific
+.swiftpm/**/xcuserdata/
+**/*.xcuserstate
+**/*.xcuserdatad/
+
+# macOS
+.DS_Store
+
+# Build outputs (local)
+build/
+DerivedData/
