@@ -20,10 +20,8 @@ const Chip = (props: ChipProps) => {
           <Image
             source={props.icon}
             style={styles.chipIcon}
-            width={14}
             importantForAccessibility="no"
             accessible={false}
-            alt={props.title}
           />
         )}
         <Text style={styles.chipText}>{props.title}</Text>

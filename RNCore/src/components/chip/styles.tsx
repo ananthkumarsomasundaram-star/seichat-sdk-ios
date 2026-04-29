@@ -25,7 +25,8 @@ export const createStyles = (currentTheme: ThemeConfig | undefined) => {
       borderColor: currentTheme?.borderNeutralPrimary,
     },
     chipIcon: {
-      tintColor: currentTheme?.fgNeutralPrimary,
+      // Raster chip PNGs are full-color; tintColor makes them disappear or flatten wrong on iOS.
+      resizeMode: 'contain',
       width: normalize(14),
       height: normalize(14),
       marginRight: Layout.dimensions.margin_4,
